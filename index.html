@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Match me - memory card</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- title section -->
+      <div class="title-section">
+        <h1>Match Me</h1>
+        <p>More focus, More fun</p>
+      </div>
+
+      <div class="menu-section">
+        <!-- menu iteams -->
+        <div class="menu-iteam">
+          <div id="timer">
+            <img src="assets/timer.png" alt="Timer icon" />
+            <p id="time">00:00</p>
+          </div>
+
+          <div id="moves">
+            <h4>Moves</h4>
+            <p id="count">0</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- game ground -->
+
+      <div class="game-card">
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>   
+      </div>
+    </div>
+
+    <!-- win pop up msg -->
+    <div class="win-popup hide" id="winPopup">
+      <img src="assets/celebration.png" alt="Trophy" id="trophy-img" />
+
+      <div class="win-text hide">
+        <div>Congralutaion! You win</div>
+      </div>
+
+      <button id="playAgainWin">Play Again</button>
+    </div>
+
+    <!-- loose popup msg -->
+    <div class="lose-popup hide" id="losePopup">
+
+      <img src="assets/time-out.png" alt="Time out" id="time-out" >
+      <div class="lose-text hide">
+        <div>Time is out ... Try again</div>
+      </div>
+
+      <button id="playAgainLose">Play Again</button>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
