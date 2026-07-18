@@ -33,8 +33,8 @@ const cards = [
   "assets/tom and jerry.JPG",
   "assets/tom and jerry.JPG",
 
-  "assets/powerpuff girls.JPG",
-  "assets/powerpuff girls.JPG",
+  "assets/powerpuff-girls.jpg",
+  "assets/powerpuff-girls.jpg",
 
   "assets/rollno21.JPG",
   "assets/rollno21.JPG",
@@ -43,7 +43,7 @@ const cards = [
   "assets/power rangers.jfif",
 
   "assets/ben10.jpg",
-"assets/ben10.jpg",
+  "assets/ben10.jpg",
 ];
 
 cards.sort(() => Math.random() - 0.5);
